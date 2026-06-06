@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 5a</title>
+  </head>
+  <body>
+
+    <p></p>
+
+    <script>
+      let name = "Musa";
+      let age = 20;
+
+      console.log("My Name is: " + name);
+      console.log("I am " + age + " years old");
+
+      console.log(`My Name is: ${name}`);
+      console.log(`I am ${age} years old`);
+
+      let coffeePrice = 5;
+      let bagelsPrice = 3;
+      let soupPrice = 9;
+
+      let cost = coffeePrice + bagelsPrice * 2 + soupPrice;
+      console.log(`cost: $${cost}`);
+
+      let taxPaid = cost * 0.1;
+      console.log(`Tax paid: $${taxPaid}`);
+
+      let totalCost = cost + taxPaid;
+      console.log(`Total cost: $${totalCost}`);
+
+      document.querySelector("p").innerHTML = `My Name is ${name} <br> I am ${age} years old.`;
+
+      document.querySelector("p").innerHTML += `<br> cost: $${cost}`;
+
+      document.querySelector("p").innerHTML += `<br> Tax paid: $${taxPaid}`;
+
+      document.querySelector("p").innerHTML += `<br> Total cost: $${totalCost}`;
+
+    </script>
+  </body>
+</html>
